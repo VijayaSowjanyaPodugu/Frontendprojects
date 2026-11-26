@@ -1,0 +1,467 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ main {
+     background-color: rgb(33, 3, 52);
+     width: 100vw;
+     height: 100vh;
+     font-family: Arial, Helvetica, sans-serif;
+
+ }
+
+ nav {
+     background-color: black;
+     padding: 20px;
+     display: flex;
+     align-items: center;
+     gap: 270px;
+     border-bottom: 1px solid rgb(163, 163, 235);
+ }
+
+ #logo {
+     color: white;
+     font-size: 40px;
+     flex-grow: 1;
+ }
+
+ #logo span {
+     color: gold;
+ }
+
+ #navigation {
+     display: flex;
+     flex-grow: 2;
+     gap: 40px;
+ }
+
+ a {
+     text-decoration: none;
+     color: white;
+     font-size: 20px;
+ }
+
+ #box {
+     display: flex;
+     flex-grow: 1;
+     gap: 40px;
+
+
+ }
+
+ button {
+     background-color: goldenrod;
+     width: 150px;
+     height: 50px;
+ }
+
+ #detalis {
+     margin: 80px;
+     text-align: center;
+     color: white;
+
+
+ }
+
+ #detalis aside {
+     font-size: 60px;
+     line-height: 60px;
+     padding: 10px;
+ }
+
+ #detalis span {
+     color: rgb(142, 83, 198);
+ }
+
+ #detalis p {
+     margin-bottom: 20px;
+     margin-top: 10px;
+
+ }
+
+ .p1 {
+     color: goldenrod;
+     letter-spacing: 6px;
+     font-weight: 600;
+     font-size: 12px;
+
+ }
+
+ .p2 {
+     color: rgb(142, 83, 198);
+     font-size: 10px;
+     letter-spacing: 6px;
+ }
+
+ #aside {
+     background-color: rgb(20, 2, 36);
+     color: white;
+     display: flex;
+     align-items: center;
+     justify-content: space-evenly;
+     padding-top: 50px;
+     padding-bottom: 100px;
+ }
+
+ #s1 p {
+     color: rgb(222, 207, 234);
+     letter-spacing: 1px;
+     margin-bottom: 10px;
+     margin-top: 10px;
+
+ }
+
+ #s1 article {
+     font-size: 50px;
+ }
+
+ #s1 article span {
+     color: rgb(142, 83, 198);
+     margin-top: 20px;
+
+ }
+
+ #s1 section {
+     border: 2px solid goldenrod;
+     height: 60px;
+     width: 220px;
+     color: goldenrod;
+     text-align: center;
+     padding: 20px;
+     /* letter-spacing: 2px; */
+     margin-top: 40px;
+
+ }
+
+ #s2 {
+     border: 2px solid goldenrod;
+     height: 300px;
+     width: 300px;
+     background-color: rgb(51, 20, 81);
+     padding: 50px;
+     text-align: center;
+ }
+
+ #s2 p {
+     padding-top: 20px;
+ }
+
+ #s2 .p5 {
+     font-size: 30px;
+     color: goldenrod;
+ }
+
+ #s2 .p6 {
+     font-size: 16px;
+     color: rgb(142, 83, 198);
+ }
+
+ #s2 p.p7 {
+     font-size: 23px;
+
+ }
+
+ #s3 span {
+     border-bottom: 5px solid goldenrod;
+     width: 20px;
+ }
+
+ #menu_items {
+     background-color: black;
+     color: white;
+     padding-top: 50px;
+     padding-bottom: 50px;
+     text-align: center;
+
+ }
+
+ #heading p {
+     padding-bottom: 16px;
+ }
+
+ #heading .p8 {
+     color: goldenrod;
+     font-size: 13px;
+     letter-spacing: 3px;
+     font-weight: 600;
+ }
+
+ #heading .p9 {
+     color: white;
+     font-size: 35px;
+ }
+
+ #heading .p9 span {
+     color: rgb(173, 126, 217);
+ }
+
+ #heading .p10 {
+     color: rgb(222, 207, 234);
+     letter-spacing: 1px;
+     font-size: 15px;
+ }
+
+ #menu {
+     border: 2px solid goldenrod;
+     padding: 80px;
+     width: 400px;
+     margin-top: 60px;
+     margin-bottom: 60px;
+     padding-top: 30px;
+     padding-bottom: 80px;
+     background-color: rgb(19, 6, 34);
+ }
+
+ #arrange {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     gap: 30px;
+
+
+ }
+
+ #menu .num {
+     font-size: 30px;
+     font-weight: 600;
+     color: goldenrod;
+     padding-bottom: 30px;
+     padding-top: 20px;
+ }
+
+ #menu .heading {
+     color: rgb(173, 126, 217);
+     font-size: 28px;
+     padding-bottom: 20px;
+
+ }
+
+ #menu .detalis {
+     color: rgb(220, 197, 240);
+     padding-bottom: 30px;
+
+
+ }
+
+
+
+ #menu .button {
+     border: 1px solid goldenrod;
+     width: 70px;
+     padding: 10px;
+ }
+
+ .line {
+     border: 2px solid gold;
+     width: 100px;
+     margin: auto;
+     margin-top: 20px;
+ }
+
+ .list {
+     display: flex;
+     justify-content: space-between;
+     margin-top: 10px;
+     margin-bottom: 20px;
+     border-bottom: 2px solid gray;
+     padding-bottom: 20px;
+ }
+
+ #chef {
+     background-color: rgb(20, 5, 34);
+     color: white;
+     padding-top: 50px;
+     padding-bottom: 50px;
+ }
+
+ #heading {
+     text-align: center;
+ }
+
+ #heading .p {
+     color: goldenrod;
+     font-size: 15px;
+     font-weight: 600px;
+     letter-spacing: 2px;
+ }
+
+ #heading .head {
+     font-size: 35px;
+     font-weight: 600px;
+     letter-spacing: 2px;
+ }
+
+ #heading .head span {
+     color: rgb(173, 126, 217);
+ }
+
+ .offers {
+     display: flex;
+     justify-content: center;
+     gap: 30px;
+ }
+
+ #specials {
+     border: 2px solid rgb(173, 126, 217);
+     height: 250px;
+     width: 300px;
+     text-align: center;
+     padding-top: 60px;
+ }
+
+ #specials .purple {
+     font-size: 20px;
+     color: rgb(173, 126, 217);
+     padding-bottom: 25px;
+     font-size: 25px;
+ }
+
+ #specials .ligthpurple {
+     color: rgb(223, 205, 237);
+     padding-bottom: 20px;
+ }
+
+ #specials .gold {
+     color: goldenrod;
+     font-size: 25px;
+     font-weight: bold;
+ }
+
+ #experience {
+     background-color: black;
+     padding: 100px 100px;
+     color: white;
+
+
+ }
+
+ #experience .head {
+     color: white;
+ }
+
+ #experience .head span {
+     color: rgb(173, 126, 217);
+ }
+
+ #choose {
+     display: flex;
+     justify-content: center;
+     gap: 30px;
+ }
+
+ #experience #card {
+     border-bottom: 4px solid goldenrod;
+     width: 300px;
+     background-color: rgb(23, 4, 42);
+     padding: 40px;
+     text-align: center;
+ }
+
+ #experience .num {
+     font-size: 30px;
+     color: goldenrod;
+     padding-bottom: 20px;
+ }
+
+ #experience .purple {
+     font-size: 20px;
+     color: rgb(173, 126, 217);
+     padding-bottom: 20px;
+ }
+
+ #experience .lpurple {
+     font-size: 15px;
+     color: rgb(211, 197, 226);
+     padding-bottom: 20px;
+
+ }
+
+ #show {
+     background-color: black;
+     padding-top: 50px;
+     padding-bottom: 50px;
+ }
+
+ #show .visit {
+     background-color: rgb(53, 11, 92);
+     border-top: 1px solid goldenrod;
+     border-bottom: 2px solid goldenrod;
+     padding: 50px 50px;
+     text-align: center;
+     color: white;
+ }
+
+ #show .visit1 {
+     font-size: 30px;
+     padding-bottom: 20px;
+ }
+
+ #show .visit1 span {
+     font-size: 30px;
+     color: rgb(173, 126, 217);
+ }
+
+ #show .visit2 {
+     font-size: 15px;
+     color: rgb(218, 199, 236);
+     padding-bottom: 20px;
+ }
+
+ #show .visit3 {
+     font-size: 20px;
+     color: goldenrod;
+     padding-bottom: 20px;
+ }
+
+ #address {
+     background-color: black;
+     color: white;
+ }
+
+ #address .add {
+     display: flex;
+     justify-content: center;
+     gap:350px;
+     padding-bottom: 50px;
+ }
+ #address1 .p{
+    padding-bottom: 10px;
+    color:goldenrod;
+    text-align: center;
+ }
+ 
+ #address1 .l{
+    color:rgb(218, 199, 236);
+    font-size:15px;
+ }
+ #tastora{
+    text-align: center;
+    padding-bottom:20px;
+ } 
+  #tastora .heading{
+    font-size: 30px;
+     padding-bottom:20px;
+    
+
+  }
+   #tastora .heading span{
+    color:goldenrod;
+    
+  }
+  #tastora .detalis{
+    color:rgb(173, 126, 217);
+    letter-spacing: 2px;
+    font-size:15px; 
+  }
+
+
+ footer {
+     border-top: 2px solid white;
+     background-color: black;
+     text-align: center;
+     color: white;
+     padding-top: 20px;
+     padding-bottom: 20px;
+ }
