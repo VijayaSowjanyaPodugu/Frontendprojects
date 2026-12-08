@@ -99,12 +99,63 @@ else
 
 
  //Amstrong nummber
- let 
+ let n = 153;
+ let temp = n;
+ let sum = 0;
+ let count=0;
+ while(temp!=0)
+ {
+    let d = n % 10;
+    count++;
+    n = n/10;
+ }
+
+ 
+ if(sum == n)
+ {
+
+  sum =sum + Math.pow(d,count);
+ console.log("Amstrong is :"+ sum);
+
+ }
+ else
+ {
+   console.log("Not An Amstrong Number");
+ }
+ 
+
+ //Fibonacci Series
+
+ let n1 =10;
+  let first = 0;
+  let second = 1;
+
+  for(i=1; i<=n1; i++)
+  {
+      console.log(frist);
+      let next = first+ second;
+
+      first =second;
+      second =next;
+  }
 
 
 
+  //
+  let value = 20;
+  for(i=500; i<=1000; i++)
+  {
+    if(value % 3 ===0 && value % 5===0)
+   {
+    console.log("Multiple by 3 and 5");
 
+   }
+   else
+   {
+    console.log("Not Multiple by 3 and 5");
 
+   }
+  }
 
 </script>
 <body>
