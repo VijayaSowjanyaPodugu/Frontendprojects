@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+#nav1
+{
+border: 2px solid red;
+display: flex;
+align-items: center;
+justify-content: space-around;
+}
+.logo-search
+{
+   margin-left: -30px;
+   gap:50px;
+   display: flex;
+
+}
+.logo
+{
+    border: 2px solid pink;
+
+}
+.search-bar
+{
+  border: 2px solid rgb(129, 130, 129);
+  height: 50px;
+  width:550px;
+  border-radius: 6px;
+  padding: 20px;
+display: flex;
+  align-items: center;
+
+  input{
+    border:none;
+    outline: none;
+    padding: 10px;
+    width:450px;
+    font-size: 15px;
+    flex-basis: 70%;
+
+  }
+
+  
+}
+.profile
+{
+    border : 2px solid rgb(14, 8, 14);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width:30%;
+
+}
+.investor{
+        border : 2px solid yellow;
+        width:90%;
+        a{
+           text-decoration: none;
+           font-size: 17px;
+           color:black;
+            
+        }
+}
+.logo-pro
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+.profile-block
+{
+    border: 2px solid blue;
+}

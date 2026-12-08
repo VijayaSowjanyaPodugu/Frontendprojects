@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables</title>
+</head>
+<script>
+
+    //1.Practice declaring and initializing variables.
+
+
+    let name = "Sowjanya";
+    let age = 20;
+    const city = "Hyderabad";
+    const professional = "Java Deveplover";
+    console.log(name, age, city, professional);
+
+
+    // 2.Practice declaring variables first and assigning values later.
+
+    let studentName;
+    let course;
+    let score;
+    studentName = "sowjanya";
+    course = "Java Full Stack";
+    score = 100;
+
+    console.log(studentName, course, score);
+
+    // TASK 3: UNDERSTANDING UNDEFINED
+    let a;
+    let b;
+    let c;
+    console.log(a, b, c);
+    a = 10;
+    b = 20;
+    c = 30;
+    console.log(a, b, c);
+
+    // TASK 4: VARIABLE VALUE UPDATE
+
+    let amount;
+    amount = 3000;
+    console.log(amount);
+    amount = 4000;
+    console.log(amount);
+
+    // TASK 5: VAR REDECLARATION CHALLENGE
+
+    var product;
+    product = "phone";
+    console.log(product);
+    product = "watch";
+    console.log(product);
+
+    //TASK 6: VAR VS LET – BLOCK SCOPE
+
+    if (true) {
+        var animal;
+        let flowers;
+        animal = "dog";
+        flowers = "louts";
+        console.log(animal);//dog
+        console.log(flowers);//louts
+
+    }
+    console.log(animal);//dog
+    //console.log(flowers);// ReferenceError
+
+    // TASK 7: FUNCTION SCOPE PRACTICE
+    function showDetils()
+    {
+        var val =250;
+        console.log(val);
+    }
+    showDetils();//250
+
+    // TASK 8: CONST RULES CHALLENGE
+    const sum = 10;
+    console.log(sum);
+    //const sum;//(error because const variable declare and intialize at a time)
+    //console.log(sum);
+    //const sum =10;//[error]( try redeclaring a const variable in the same scope.)
+    //console.log(sum);
+
+
+
+
+//TASK 9: HOISTING OUTPUT PREDICTION
+
+console.log (study);//undefined
+var study;
+
+// console.log(num);//[error]Cannot access 'num' before initialization   
+// let num;
+
+// console.log(cell);//[error]Cannot access 'num' before initialization
+// const cell=9;
+
+
+
+// TASK 10: FINAL BOSS – VARIABLE BEHAVIOR LAB
+// ````````
+
+// OBJECTIVE: JavaScript Variable Behavior Lab
+// ``````````
+// 	Demonstrate and explain the behavior of var, let, and const through multiple independent examples.
+
+let color = "pink";
+console.log("color : "+color);
+color = "red";
+console.log("color : "+color);
+
+let employee;
+console.log(employee);//undefine
+
+var employeeId=20;
+console.log(employeeId);
+employeeId = 30;
+console.log(employeeId);
+
+
+
+
+
+
+
+
+
+
+
+</script>
+
+<body>
+
+</body>
+
+</html>
