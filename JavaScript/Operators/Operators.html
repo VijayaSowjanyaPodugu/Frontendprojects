@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operators</title>
+</head>
+<script>
+    
+    //TASK 1: addition, subtraction, multiplication, division, and modulus.
+    let a = 20;
+    let b = 6;
+    console.log(a+b);
+    console.log(a-b);
+    console.log(a*b);
+    console.log(a%b);
+    console.log(a/b);
+   
+ 
+   //TASK 2:RELATIONAL OPERATOR
+   let x = 15;
+   let y=10;
+   console.log(x>y);//true
+   console.log(x<y);//false
+   console.log(x>=y);//true
+   console.log(x<=y);//false
+   
+
+   //TASK 3:EQUALITY OPERATOR
+   let c = 25;
+   let d = "25";
+   console.log(c==d);//true
+   console.log(c===d);//false
+   console.log(c!=d);//false
+   console.log(c!==d);//true
+  
+    //TASK 4:LOGICAL CONDITIONS
+    let age = 22;
+    let score = 75;
+    console.log(age >= 18 && age <= 60);//ture
+    console.log(age <= 18 || age >= 60);//false
+    console.log(!(score >= 50));//false
+ 
+
+
+
+    //TASK 5: SHORTHAND ASSIGNMENT OPERATORS
+    let amount = 100;
+    amount +=25;
+    console.log(amount);//125
+    amount -= 10;
+    console.log(amount);//155
+    amount *= 2;
+    console.log(amount);//230
+    amount /=5;
+    console.log(amount);//46
+    amount %10;
+    console.log(amount);//46
+    amount **=2;
+    console.log(amount);//2116
+
+
+//TASK 6: CONCATENATION AND TYPE COERCION
+
+let name ="Bharath";
+let item =4;
+let isMember = true;
+console.log("Welcome"+name);//Bharath
+console.log(100+" apple ");//100 apple
+console.log(item+isMember);//4+1=5
+
+
+
+//TASK 7: PRE-INCREMENT VS POST-INCREMENT
+let i =5;
+console.log(i++);//5
+console.log(++i);//7
+
+//TASK 8: PRE-DECREMENT VS POST-DECREMENT
+let dec = 12;
+console.log(dec--);//12
+console.log(--dec);//10
+
+
+//TASK 9: TERNARY OPERATOR RESULT
+let number =37
+console.log(number % 2 === 0? "Even":"Odd");//Odd
+
+
+//Task 10 : Student Grade Evaluator
+
+let studenName = "Bharath";
+let marks ="95";
+if(marks===100)
+{
+       console.log("Result="+marks);
+    console.log("Grade : Perfect Score");
+    
+}
+else if(marks>=90 && marks<100)
+{
+    console.log("Result:"+marks);
+    console.log("Grade : Excellent");
+}
+else if(marks>=35)
+{
+    console.log("Result:"+marks);
+        console.log("Grade : Pass");
+}
+else
+{
+ console.log("Result:"+marks);
+        console.log("Grade : Fail");
+}
+        
+
+//Task 11: Login Authentication System
+let userName = "Admin";
+let password =12345;
+
+if(userName ==="Admin" && password===12345)
+{
+     console.log("Login Successful");
+}
+if(userName !=="Admin" && password!==12345){
+    console.log("Invalid Username or Password");
+    
+}
+else{
+    console.log("Password Incorrect");
+}
+ 
+
+//Task 12: Number Analyzer
+let value =34;
+if(value > 0)
+{
+ console.log("Positive Number");
+
+}
+else if(value < 0)
+{
+    console.log("Negative Number");
+}
+else
+{
+    console.log("Zero");
+}
+
+if(value%2 ===0)
+{
+console.log("Even Number");
+}
+else
+{
+console.log("Odd Number");
+}
+
+if(value%5 ===0)
+{
+    console.log("Divisible by 5");
+}
+else
+{
+    console.log("Not Divisible by 5");
+}
+
+
+
+</script>
+
+<body>
+
+</body>
+
+</html>
