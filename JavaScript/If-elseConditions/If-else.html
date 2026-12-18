@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>if-else conditions</title>
+</head>
+<script>
+    //1. CHECK WHETHER A NUMBER IS POSITIVE.
+    let number = 5;
+    if (number >= 0) {
+        console.log(number + " Positive Number");
+    }
+
+
+
+    //2. CHECK WHETHER A NUMBER IS NEGATIVE.
+    let num = -9;
+    if (num < 0) {
+        console.log(num + " is Negative Number");
+    }
+
+
+
+    //3. EVEN OR ODD
+    let number1 = 21;
+    if (number1 % 2 === 0) {
+        console.log(number1 + " is Even Number");
+    }
+    else {
+        console.log(number1 + " is Odd number");
+    }
+
+
+    //4. VOTING ELIGIBILITY
+    let age = 17;
+    if (age >= 18) {
+        console.log("Eligible to vote");
+    }
+    else {
+        console.log("Not Eligible to vote");
+    }
+
+    //5. COMPARE TWO NUMBERS
+
+    let a = 39;
+    let b = 36;
+    if (a > b) {
+        console.log("A is greater");
+    }
+    else if (a < b) {
+        console.log("B is greater");
+    }
+    else {
+        console.log("Both numbers are equal");
+    }
+
+    //6. FIND THE LARGEST OF THREE NUMBERS
+
+    let a1 = 75;
+    let b1 = 72;
+    let c1 = 7;
+    if (a1 > b1) {
+        console.log("a1", a1);
+    }
+    else if (b1 > c1) {
+        console.log("b1", b1);
+    }
+    else if (c1 > a1) {
+        console.log("c1", c1);
+    }
+    else if (a1 = b1 = c1) {
+        console.log("all three values are equal");
+    }
+    else {
+        console.log("Inavaild");
+    }
+
+
+    //7. IDENTIFY A NUMBER
+    let num2 = 0;
+    if (num2 > 0) {
+        console.log("Number is =", num2, ",Positive")
+    }
+    else if (num2 < 0) {
+        console.log("Number is =", num2, ", Negative");
+    }
+    else {
+        console.log("Nummber is ", num2, "Zero");
+    }
+
+
+    //8. STUDENT GRADE CALCULATOR
+
+    let marks = 86;
+    if (marks < 0 && marks > 100) {
+        console.log("Invalid marks");
+    }
+    else if (marks >= 90 && marks <= 100) {
+        console.log("Grade A");
+    }
+    else if (marks >= 75 && marks <= 89) {
+        console.log("Grade B");
+    }
+    else if (marks >= 60 && marks <= 74) {
+        console.log("Grade C");
+    }
+    else if (marks >= 40 && marks <= 59) {
+        console.log("Grade D");
+    }
+    else {
+        console.log("Fail");
+    }
+
+
+
+    //9. DAY NAME FINDER
+    let day = 4;
+
+    switch (day) {
+        case 1:
+            console.log("Monday");
+            break;
+
+        case 2:
+            console.log("Tuesday");
+            break;
+
+        case 3:
+            console.log("Wednesday");
+            break;
+
+        case 4:
+            console.log("Thursday");
+            break;
+
+        case 5:
+            console.log("Friday");
+            break;
+
+        case 6:
+            console.log("Saturday");
+            break;
+
+        case 7:
+            console.log("Sunday");
+            break;
+
+        default:
+            console.log("Invalid day");
+    }
+
+
+    //10. SIMPLE CALCULATOR
+    let a3 = 20;
+    let b3 = 5;
+    let operator = "/";
+
+    switch (operator) {
+        case "+":
+            console.log("Addition:", a3 + b3);
+            break;
+
+        case "-":
+            console.log("Subtraction:", a3 - b3);
+            break;
+
+        case "*":
+            console.log("Multiplication:", a3 * b3);
+            break;
+
+        case "/":
+            if (b === 0) {
+                console.log("Cannot divide by zero");
+            } else {
+                console.log("Division:", a3 / b3);
+            }
+            break;
+
+        default:
+            console.log("Invalid operator");
+    }
+
+
+
+
+    //11. VOWEL OR CONSONANT
+
+    let character = "e";
+
+    if (
+        (character >= "a" && character <= "z") ||
+        (character >= "A" && character <= "Z")
+    ) {
+        if (
+            character === "a" || character === "e" ||
+            character === "i" || character === "o" ||
+            character === "u" || character === "A" ||
+            character === "E" || character === "I" ||
+            character === "O" || character === "U"
+        ) {
+            console.log("Vowel");
+        } else {
+            console.log("Consonant");
+        }
+    }
+    else {
+        console.log("Invalid character");
+    }
+
+    //12. NUMBER OF DAYS IN A MONTH
+
+    let month = 2;
+
+    switch (month) {
+        case 1:
+        case 3:
+        case 5:
+        case 7:
+        case 8:
+        case 10:
+        case 12:
+            console.log("31 days");
+            break;
+
+        case 4:
+        case 6:
+        case 9:
+        case 11:
+            console.log("30 days");
+            break;
+
+        case 2:
+            console.log("28 or 29 days");
+            break;
+
+        default:
+            console.log("Invalid month");
+    }
+
+
+    //13. ELECTRICITY USAGE CATEGORY
+    let units = 201;
+    if (units >= 0 && units <= 100) {
+        console.log("Low usage");
+    }
+    else if (units >= 101 && units <= 200) {
+        console.log("Medium usage");
+    }
+    else if (units >= 201 && units <= 300) {
+        console.log("High usage");
+    }
+    else if (units >= 301 && units <= 400) {
+        console.log("Very high usage");
+    }
+    else {
+        console.log("Invaild ");
+    }
+
+
+
+    //14. CHECK THE TYPE OF TRIANGLE
+
+    let side1 = 5;
+    let side2 = 5;
+    let side3 = 8;
+
+    if (side1 > 0 && side2 > 0 && side3 > 0) 
+    {
+        if (side1 + side2 > side3 && side1 + side3 > side2 && side2 + side3 > side1) 
+        {
+            if (side1 === side2 && side2 === side3) 
+            {
+                console.log("Equilateral triangle");
+            }
+            else if (side1 === side2 || side2 === side3 || side1 === side3) 
+            {
+                console.log("Isosceles triangle");
+            }
+            else 
+            {
+                console.log("Scalene triangle");
+            }
+        }
+        else 
+        {
+            console.log("Invalid triangle");
+        }
+
+    }
+    else
+    {
+        console.log("Invalid triangle");
+    }
+
+    //15. MINI ATM MENU
+    let balance =5000;
+    let choice = 2;
+    let amount = 1500;
+
+    console.log("")
+
+    if(choice==1)
+    {
+
+    }
+
+
+</script>
+
+<body>
+
+</body>
+
+</html>
