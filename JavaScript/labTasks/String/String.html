@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<script>
+  // //Task 1: Welcome Message
+  // let userName = prompt("Enter Your Name :");
+  // console.log(`Welcome ${userName}to JavaScript!`);
+
+
+  // //Task 2: Name Formatter
+  // let name = prompt("Enter Name :");
+  // console.log("Original : " + name);
+  // console.log("Uppercase : " + name.toUpperCase());
+  // console.log("Lowercase : " + name.toLowerCase());
+
+  // //Task 3: Username Validator
+  // let username = prompt("Enter Username : ");
+  // if (username.length === 0) 
+  // {
+  //     console.log("Username is Required");
+  // }
+  // else
+  // {
+  //     console.log("Welcome"+username);
+  // }
+
+  //    //Task 4: Character Counter
+  //    let comment = prompt("Enter Comment : ");
+  //    console.log("Characters Used :"+comment.length);
+  //    let total = 100 - comment.length;
+  //    console.log("Characters Left :"+total);
+
+  //Task 5: Student Profile Generator
+
+  //   let studentName= prompt("Enter Name : ");
+  //   let collegeName = prompt("Enter College : ");
+  //   let course = prompt("Enter Course : ");
+  //   console.log("Student Name : "+studentName);
+  //   console.log("College Name : "+collegeName);
+  //   console.log("Course : "+course);
+
+
+  //Task 6: Convert to Sentence Case Problem
+
+  // function convertToSentenceCase(str) {
+  //   return str.charAt(0).toUpperCase() + str.slice(1) + str.toLowerCase()
+  //   {
+  //     console.log("wElCOme TO jAVaScrIPt");
+  //   };
+  // }
+  // convertToSentenceCase();
+
+
+  //Task 7: Validate User Name
+
+  // function username(str) 
+  // {
+  //   if (name.charCodeAt(0) >= 65 && name.charCodeAt(0) <= 90) 
+  //   {
+  //     console.log("Valid User Name");
+  //   }
+  //   else {
+  //     console.log("Name must start with an uppercase letter.");
+  //   }
+  // }
+  // username("Sowjanya");
+
+  //Task 8: Email Analyzer
+
+ 
+// let email = prompt("Enter Your Email:");
+
+// let index = email.indexOf("@");
+
+// let userId = email.substring(0, index);
+
+// let domain = email.substring(index + 1);
+
+// console.log("User ID : " + userId);
+// console.log("Domain : " + domain);
+
+// function verifyGmail(email) {
+
+//     if (email.endsWith("@gmail.com")) {
+//         console.log("Gmail Account : Yes");
+//     }
+//     else {
+//         console.log("Gmail Account : No");
+//     }
+
+// }
+
+// verifyGmail(email);
+
+//Task 9: Count Occurrences of a Character
+
+
+
+// let str = prompt("Enter a String:");
+
+// let character = prompt("Enter a Character:");
+
+// let count = 0;
+
+// for (let i = 0; i < str.length; i++) {
+
+//     if (str.charAt(i) == character) {
+
+//         count++;
+//     }
+
+// }
+
+// console.log("Character '" + character + "' appears " + count + " times.");
+
+  
+
+//Task 10: Full Name Splitter
+
+
+let fullName = prompt("Enter Your Full Name:");
+
+let index = fullName.indexOf("-");
+
+if (index != -1 && index != 0 && index != fullName.length - 1) {
+
+    let names = fullName.split("-");
+
+    if (names.length == 2) {
+
+        console.log("First Name : " + names[0]);
+
+        console.log("Last Name : " + names[1]);
+
+    }
+    else {
+        console.log("Invalid Format");
+    }
+
+}
+else {
+
+    console.log("Invalid Format");
+
+}
+
+
+
+
+</script>
+
+<body>
+
+</body>
+
+</html>
