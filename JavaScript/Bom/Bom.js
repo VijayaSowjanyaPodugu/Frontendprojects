@@ -16,27 +16,27 @@
 
 
 
-//location
-let instagram =()=>
-{
-    location.href="https://www.instagram.com";
+// //location
+// let instagram =()=>
+// {
+//     location.href="https://www.instagram.com";
 
-};
-let facebook =()=>
-{
-    location.assign("https://www.facebook.com");
+// };
+// let facebook =()=>
+// {
+//     location.assign("https://www.facebook.com");
 
-};
-let swiggy =()=>
-{
-    location.replace("https://www.swiggy.com");
+// };
+// let swiggy =()=>
+// {
+//     location.replace("https://www.swiggy.com");
 
-};
-let reload =()=>
-{
-    location.reload();
+// };
+// let reload =()=>
+// {
+//     location.reload();
 
- };
+//  };
 
 
 
@@ -88,12 +88,23 @@ let reload =()=>
 
 //SetTimeOut
  
-console.log(start);
-setTimeout(()=>{
-console.log("I am a time out function");
-},
-2000);
-console.log(end);
+// console.log("start");
+// setTimeout(()=>{
+// console.log("I am a time out function");
+// },
+// 2000);
+// console.log("end");
+
+
+//clearInterval
+// let count=1;
+// let s =setInterval(()=>
+// {
+//     if(count>5)
+//     {
+//         clearInterval(s);
+//     }
+// });
 
 
 
