@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(74, 75, 75);
+        }
+        *{
+            padding: 0;
+            flex:0;
+            box-sizing: border-box; 
+        }
+        #navigation
+        {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap:50px;
+            background-color: aqua; 
+            height: 90px;
+            width:100%;
+             
+        }
+        #logo
+        {
+            padding:80px;
+        }
+        #Conact
+        {
+            width: 100%;
+
+        }
+
+        #fields
+        {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width:100%;
+            gap:90px;
+            flex-grow: 2;
+        }
+         #fields button
+         {
+            border: none;
+            background-color: aqua;
+         }
+    </style>
+   
+</head>
+
+<body>
+
+   
+    <nav id="navigation">
+        <section id =logo>
+            <p>logo</p>
+        </section>
+
+        <section id="fields">
+            <button onclick="home()">Home</button>
+            <button onclick="about()">About</button>
+            <button onclick="cart()">Cart</button>
+            <button onclick="conact()">Conact us</button>
+        </section>
+    </nav>
+</body>
+
+ <script src="./navBom.js"></script>
+</html>

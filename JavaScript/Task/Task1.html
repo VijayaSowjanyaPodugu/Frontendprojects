@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find the best selling product</title>
+</head>
+<script>
+    let orders = 
+    [
+        {
+           orderId:101,
+           products:[{name:"Laptop",quantity:2},{name:"Mouse",quantity:5}],
+        },
+        {
+           orderId:102,
+           products:[{name:"Laptop",quantity:3},{name:"Keyboard",quantity:4}],
+        },
+        {
+           orderId:103,
+           products:[{name:"Mouse",quantity:2},{name:"Keyboard",quantity:1}],
+        },
+
+    ];
+
+
+  for(let i =0;i<orders.length;i++)
+  {
+    // console.log(orders[i]); 
+
+    let best = orders[i].products[i];
+
+    for(let order of orders)
+  {
+    for(let product of order.products)
+  {
+
+    
+    if(product.quantity >= best.quantity)
+  {
+    best = product;
+  }
+  
+  document.write("Product Name : "+product.name+"<br><br>");
+    document.write("Product Name : "+product.quantity+"<br><br>");
+  }
+  }
+  console.log(best.name);
+  document.write("Best Selling Product "+best.name+"<br><br>");
+  document.write("Best Selling Quantity "+best.quantity);
+  break;
+  //   for(j=0;j<orders[i].products.length;j++)
+  // {
+  //   console.log("product name "+orders[i].products[j].name);
+  //   console.log("Quantity :"+orders[i].products[j].quantity)
+  //   if(orders[i].products[j].name==="laptop")
+  // {
+  //   let totalLaptop = quantity+
+  //   console.log("total laptop count: "+quantity)
+  // }
+
+  // }
+  console.log(order[i]);
+  }
+
+</script>
+<body>
+    
+</body>
+</html>

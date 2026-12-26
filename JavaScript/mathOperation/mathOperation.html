@@ -1,25 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
 <script>
-    //Math Operations
-    console.log(Math.min(10,67,56,23));//10
-    console.log(Math.max(10,67,56,23));//67
-    console.log(Math.abs(-90));//90
+    let details = {
+        productName: "Mobile",
+        productPrice: 50000
+    }
+    console.log(details);//{productName: 'Mobile', productPrice: 50000}
+    console.log(Object.keys(details));//['productName', 'productPrice']
+    console.log(Object.values(details));//['Mobile', 50000]
+    console.log(Object.entries(details));//[Array(2), Array(2)]
+    console.log(Object.hasOwn(details, "product"));//false
+    console.log(Object.hasOwn(details, "productName"));//true
 
-    console.log(Math.random()*10);//8.894177404708724
+    
+    //CRUD OPERATIONS
+    console.log(details);//{productName: 'Mobile', productPrice: 50000}
+    //ADD PROPERTY
+    details.place = "HYD";
+    console.log(details);//{productName: 'Mobile', productPrice: 50000, place: 'HYD'}
+    //UPDATE PROPERTY
+    details.productPrice = 60000;
+    console.log(details);//{productName: 'Mobile', productPrice: 60000, place: 'HYD'}
+
+    //DETETE PROPERTY
+    delete details.productPrice
+    console.log(details);//{productName: 'Mobile', place: 'HYD'}
+
+
+    //Math Operations
+    console.log(Math.min(10, 67, 56, 23));//10
+    console.log(Math.max(10, 67, 56, 23));//67
+    console.log(Math.abs(-90));//90
+    console.log(Math.pow(12, 2));
+    console.log(Math.floor(0.5));
+    console.log(Math.floor(10.9));
+    console.log(Math.ceil(10.9));
+    console.log(Math.ceil(10.1));
+    console.log(Math.trunc(10.1));
+    console.log(Math.trunc(10.9));
+    console.log(Math.round(10.9));
+    console.log(Math.round(10.45));
+    console.log(Math.round(10.49));
+    console.log(Math.sqrt(9));
+    console.log(Math.sqrt(16));
+    console.log(Math.sqrt(36));
+    console.log(Math.sqrt(144));
+    console.log(Math.sqrt(169));
+    console.log(Math.cbrt(125));
+    console.log(Math.cbrt(8));
+
+
+
+
+
+
+
+    console.log(Math.random() * 10);//8.894177404708724
     console.log(Math.random());//0 0 0...
-    console.log(Math.floor(Math.random()*10));// print in range of 0 to 9 randaomly
-    console.log(Math.floor(Math.random()*100));//double digit number only 0 to 100
-    console.log(Math.floor(Math.random()*(1000-100+1)+100));
+    console.log(Math.floor(Math.random() * 10));// print in range of 0 to 9 randaomly
+    console.log(Math.floor(Math.random() * 100));//double digit number only 0 to 100
+    console.log(Math.floor(Math.random() * (1000 - 100 + 1) + 100));
 
 
 </script>
+
 <body>
-    
+
 </body>
+
 </html>
